@@ -1,0 +1,120 @@
+{
+    "name": "Happiness",
+    "variables": {
+        "input": {
+            "age": {
+                "universe": [],
+                "terms": {
+                    "kid": {
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "young": {
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "adult": {
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "old": {
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    }
+                }
+            },
+            "gender": {
+                "universe": [],
+                "terms": {
+                    "female": {
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "male": {
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    }
+                }
+            },
+            "daily_screen_time": {
+                "universe": [],
+                "terms": {
+                    "small": {
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "medium": {
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "normal": {
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "big": {
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    }
+                }
+            }
+        },
+        "output": {
+            "happiness_index": {
+                "universe": [],
+                "terms": {
+                    "over-low": {
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "low": {
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "medium": {
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "high": {
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "over-high": {
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "rules": []
+}

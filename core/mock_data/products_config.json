@@ -1,0 +1,147 @@
+{
+    "name": "Products",
+    "second_name": "Продукты",
+    "variables": {
+        "input": {
+            "price": {
+                "second_name": "цена",
+                "universe": [],
+                "terms": {
+                    "over-low": {
+                        "second_name": "очень низкая",
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "low": {
+                        "second_name": "низкая",
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "medium": {
+                        "second_name": "средняя",
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "high": {
+                        "second_name": "высокая",
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "over-high": {
+                        "second_name": "очень высокая",
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    }
+                }
+            },
+            "rating": {
+                "second_name": "рейтинг",
+                "universe": [],
+                "terms": {
+                    "low": {
+                        "second_name": "низкий",
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "middle": {
+                        "second_name": "средний",
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "high": {
+                        "second_name": "высокий",
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    }
+                }
+            },
+            "count": {
+                "second_name": "количество отзывов",
+                "universe": [],
+                "terms": {
+                    "low": {
+                        "second_name": "низкое",
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "medium": {
+                        "second_name": "среднее",
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "high": {
+                        "second_name": "высокое",
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    }
+                }
+            }
+        },
+        "output": {
+            "result": {
+                "second_name": "результат",
+                "universe": [],
+                "terms": {
+                    "bad": {
+                        "second_name": "плохой товар",
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "not-bad": {
+                        "second_name": "неплохой товар",
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "normal": {
+                        "second_name": "нормальный товар",
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "good": {
+                        "second_name": "хороший товар",
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    },
+                    "perfect": {
+                        "second_name": "отличный товар",
+                        "membership_function": {
+                            "type": null,
+                            "params": null
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "rules": []
+}

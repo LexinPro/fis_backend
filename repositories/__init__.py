@@ -1,0 +1,2 @@
+from repositories.user_repository import UserRepository
+from repositories.fuzzy_configurator_repository import FuzzyConfiguratorRepository

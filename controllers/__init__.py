@@ -1,0 +1,2 @@
+from controllers.user_controller import UserController
+from controllers.fuzzy_configurator_controller import FuzzyConfiguratorController
